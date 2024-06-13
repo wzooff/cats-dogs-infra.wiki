@@ -1,5 +1,3 @@
-# Helm Chart Testing
-
 Helm charts can be tested in many ways, so lets understand first _WHAT_ and _WHY_ we want to test. And then will see _HOW_ we can achieve that.
 
 ## Types of tests
